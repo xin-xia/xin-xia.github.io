@@ -40,6 +40,7 @@ AI and SE, Inteligent Software Engineering, Large Language Model,  Empirical Sof
 
 
 #### IEEE Transactions on Software Engineering
+1. Minying Fang, Yuying Li, Mengjiao Zhang, <strong>Xin Xia</strong>,  Dunwei Gong,   Junwei Du.  "OmniSum: Bridging the Supervision Gap in Code Summarization via Multi-Dimensional Alignment".  IEEE Transactions on Software Engineering (TSE), Accepted <br /> 
 
 1. Guang Yang, Xing Hu, Xiang Chen, <strong>Xin Xia</strong>. "Semantic Consensus Decoding: Backdoor Defense for Verilog Code Generation" IEEE Transactions on Software Engineering (TSE), Accepted as a Full Paper <br />
 1. Yulei Zhang, Yifan Yang, Zejun Zhang, Xiaoqian Li, Kui Liu, Zhenchang Xing, <strong>Xin Xia</strong>, Lingfeng Bao. "GUIGroup: Enabling Functional Layout Grouping with Multimodal Large Language Models".  IEEE Transactions on Software Engineering (TSE), Accepted <br />
@@ -161,6 +162,14 @@ Case Study of Code Clone Detection and Defect Prediction". IEEE Transactions on 
 ### Top Conference Papers
 
 #### ICSE
+1. Guang Yang, Xing Hu, Xiang Chen, Yihong Dong, <strong>Xin Xia</strong>. "PRO-DIFF: Detecting Backdoor Triggers in Code LLMs via Memorization-Generalization Differences". ICSE 2027: Accepted as a Full Paper.  <br/>
+1. Shichao Xue, Huan Li, Xing Hu, Han Peng, <strong>Xin Xia</strong>. "From Hotspots to Code Edits: Profiling-Guided Agents for Repository Performance Optimization". ICSE 2027: Accepted as a Full Paper.  <br/>
+1. Qi Zhan, Xing Hu, <strong>Xin Xia</strong>, Shanping Li.  "Differential Program Synthesis for Evolving High-Performance Kernels". ICSE 2027: Accepted as a Full Paper.  <br/>
+1. Tingwei Zhu, Junwei Zhang, Zhongxin Liu, Yangguang Feng, Xuanting Chen, <strong>Xin Xia</strong>. "Towards Understanding Issues in the Agent Skill Ecosystem: A Dual-Perspective Analysis". ICSE 2027: Accepted as a Full Paper.  <br/>
+1. Huan Li, Xing Hu, <strong>Xin Xia</strong>, Xinyu Wang.  "4SafeR: Flow-Sensitive Suite Synthesis for the Soundness of Unsafe Rust". ICSE 2027: Accepted as a Full Paper.  <br/>1
+1. Fanjing Luo, Siqi Wang, Xing Hu, <strong>Xin Xia</strong>.  "Bottleneck-Constrained Code Generation: Hard Profiling Gates for LLM GPU Kernel Optimization". ICSE 2027: Accepted as a Full Paper.  <br/>
+1. Shuhan Liu, Yukai Zhao, Xing Hu, Kui Liu, Xiaohu Yang, <strong>Xin Xia</strong>.  "BOUND: Boundary-Oriented Model Editing for Package Hallucination". ICSE 2027: Accepted as a Full Paper.  <br/>
+1. Yue Zhang, Guang Yang, Xing Hu, <strong>Xin Xia</strong>. "LOREBench: A Repository-Level Code Generation Benchmark for Low-Resource Languages". ICSE 2027: Accepted as a Full Paper.  
 1. Yi Gao, Xing Hu, Tongtong Xu, Jiali Zhao, Xiaohu Yang, <strong>Xin Xia</strong>. "Depradar: Agentic Coordination for Context-Aware Defect Impact Analysis in Deep Learning Libraries". ICSE 2026: Accepted as a Full Paper.  <br/>
 1. Zhipeng Xue, Zhipeng Gao, Tongtong Xu, Xing Hu, <strong>Xin Xia</strong>, Shanping Li. "Actionable Warning Is Not Enough: Recommending Valid Actionable Warnings with Weak Supervision". ICSE 2026: Accepted as a Full Paper.  <br/>
 1. Zirui Chen, Zhipeng Xue, Jiayuan Zhou, Xing Hu, <strong>Xin Xia</strong>, Xiaohu Yang. "Diffploit: Facilitating Cross-Version Exploit Migration for Open Source Library Vulnerabilities". ICSE 2026: Accepted as a Full Paper.  <br/>
@@ -280,6 +289,11 @@ Case Study of Code Clone Detection and Defect Prediction". IEEE Transactions on 
 1. Shengyi Pan, You Wang, Zhongxin Liu, Xing Hu, <strong>Xin Xia</strong>, Shanping Li. "Automating Zero-Shot Patch Porting for Hard Forks". ISSTA 2024: Accepted as a Full Paper.   <br />
 1. Zhongxin Liu, Kui Liu,  <strong>Xin Xia</strong>, Xiaohu Yang.  "Towards More Realistic Evaluation for Neural Test Oracle Generation". The ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2023).     Accepted as a  Full Paper.      <br />
 1. Pavneet Singh Kochhar, <strong>Xin Xia</strong>, David Lo and Shanping Li. "Practitioners' Expectations on Automated Fault Localization".  ACM International Symposium on Software Testing and Analysis (ISSTA 2016). Accepted as a Full Paper. <br />
+
+#### ICLR
+
+1. Zirui Chen, Zhipeng Xue, Jiayuan Zhou, Xing Hu, <strong>Xin Xia</strong>, Xiaohu Yang.  "Beyond Full-Trajectory Imitation: Localized Expert Supervision for Issue Reproduction".  ICLR 2027: Accepted as a Full Paper.  <br/>
+1. Huan Li, Xing Hu, <strong>Xin Xia</strong>, Xinyu Wang "ChunkOPD: Efficient Strict On-Policy Distillation via Chunk-Wise Execution".  ICLR 2027: Accepted as a Full Paper.  <br/>
 
 #### OOPSLA
 1. Yan Wang, Ling Ding, Jiechen Sun, Tien Nguyen, Shaohua Wang, Aashish Yadavally, <strong>Xin Xia</strong>, Yanan Zheng. "T-REX: Teaching Large Language Models to Reason with Verbalized Execution Semantics". OOPSLA 2026: Accepted as a Full Paper.  <br/>
