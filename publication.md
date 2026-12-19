@@ -6,7 +6,7 @@ permalink: /publication/
 
 ## Publication Summary
 
-<strong>Journal Papers (161)</strong>: IEEE Transactions on Software Engineering * 44,  ACM Transactions on Software Engineering and Methodology * 50, Empirical Software Engineering * 23,  ACM Computing Surveys * 3, IEEE  Transactions on Dependable and Secure Computing * 1, IEEE Transactions on Service Computing * 1. 
+<strong>Journal Papers (162)</strong>: IEEE Transactions on Software Engineering * 45,  ACM Transactions on Software Engineering and Methodology * 50, Empirical Software Engineering * 23,  ACM Computing Surveys * 3, IEEE  Transactions on Dependable and Secure Computing * 1, IEEE Transactions on Service Computing * 1. 
 
 <strong>Conference Papers (244)</strong>: ICSE * 44, ASE * 39, FSE* 17,  ISSTA * 14, NeurIPS * 1, ICLR * 2, UbiComp * 1
 
@@ -16,6 +16,11 @@ permalink: /publication/
 
 
 ## 2027
+
+### Journal Papers
+
+162. Minying Fang, Yuying Li, Mengjiao Zhang, <strong>Xin Xia</strong>,  Dunwei Gong,   Junwei Du.  "OmniSum: Bridging the Supervision Gap in Code Summarization via Multi-Dimensional Alignment".  IEEE Transactions on Software Engineering (TSE), Accepted <br />
+
 
 ### Conference Papers
 
