@@ -166,7 +166,7 @@ Case Study of Code Clone Detection and Defect Prediction". IEEE Transactions on 
 1. Shichao Xue, Huan Li, Xing Hu, Han Peng, <strong>Xin Xia</strong>. "From Hotspots to Code Edits: Profiling-Guided Agents for Repository Performance Optimization". ICSE 2027: Accepted as a Full Paper.  <br/>
 1. Qi Zhan, Xing Hu, <strong>Xin Xia</strong>, Shanping Li.  "Differential Program Synthesis for Evolving High-Performance Kernels". ICSE 2027: Accepted as a Full Paper.  <br/>
 1. Tingwei Zhu, Junwei Zhang, Zhongxin Liu, Yangguang Feng, Xuanting Chen, <strong>Xin Xia</strong>. "Towards Understanding Issues in the Agent Skill Ecosystem: A Dual-Perspective Analysis". ICSE 2027: Accepted as a Full Paper.  <br/>
-1. Huan Li, Xing Hu, <strong>Xin Xia</strong>, Xinyu Wang.  "4SafeR: Flow-Sensitive Suite Synthesis for the Soundness of Unsafe Rust". ICSE 2027: Accepted as a Full Paper.  <br/>1
+1. Huan Li, Xing Hu, <strong>Xin Xia</strong>, Xinyu Wang.  "4SafeR: Flow-Sensitive Suite Synthesis for the Soundness of Unsafe Rust". ICSE 2027: Accepted as a Full Paper.  <br/>
 1. Fanjing Luo, Siqi Wang, Xing Hu, <strong>Xin Xia</strong>.  "Bottleneck-Constrained Code Generation: Hard Profiling Gates for LLM GPU Kernel Optimization". ICSE 2027: Accepted as a Full Paper.  <br/>
 1. Shuhan Liu, Yukai Zhao, Xing Hu, Kui Liu, Xiaohu Yang, <strong>Xin Xia</strong>.  "BOUND: Boundary-Oriented Model Editing for Package Hallucination". ICSE 2027: Accepted as a Full Paper.  <br/>
 1. Yue Zhang, Guang Yang, Xing Hu, <strong>Xin Xia</strong>. "LOREBench: A Repository-Level Code Generation Benchmark for Low-Resource Languages". ICSE 2027: Accepted as a Full Paper.  
