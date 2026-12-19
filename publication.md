@@ -8,7 +8,7 @@ permalink: /publication/
 
 <strong>Journal Papers (161)</strong>: IEEE Transactions on Software Engineering * 44,  ACM Transactions on Software Engineering and Methodology * 50, Empirical Software Engineering * 23,  ACM Computing Surveys * 3, IEEE  Transactions on Dependable and Secure Computing * 1, IEEE Transactions on Service Computing * 1. 
 
-<strong>Conference Papers (234)</strong>: ICSE * 36, ASE * 39, FSE* 17, ICSME * 8, MSR * 6,  ISSTA * 14, NeurIPS * 1, IJCAI * 1, UbiComp * 1
+<strong>Conference Papers (244)</strong>: ICSE * 44, ASE * 39, FSE* 17,  ISSTA * 14, NeurIPS * 1, ICLR * 2, UbiComp * 1
 
 <strong>Book Chapter (3) </strong> 
 
@@ -18,6 +18,26 @@ permalink: /publication/
 ## 2027
 
 ### Conference Papers
+
+244. Zirui Chen, Zhipeng Xue, Jiayuan Zhou, Xing Hu, <strong>Xin Xia</strong>, Xiaohu Yang.  "Beyond Full-Trajectory Imitation: Localized Expert Supervision for Issue Reproduction".  ICLR 2027: Accepted as a Full Paper.  <br/>
+
+243. Huan Li, Xing Hu, <strong>Xin Xia</strong>, Xinyu Wang "ChunkOPD: Efficient Strict On-Policy Distillation via Chunk-Wise Execution".  ICLR 2027: Accepted as a Full Paper.  <br/>
+
+242. Guang Yang, Xing Hu, Xiang Chen, Yihong Dong, <strong>Xin Xia</strong>. "PRO-DIFF: Detecting Backdoor Triggers in Code LLMs via Memorization-Generalization Differences". ICSE 2027: Accepted as a Full Paper.  <br/>
+
+241. Shichao Xue, Huan Li, Xing Hu, Han Peng, <strong>Xin Xia</strong>. "From Hotspots to Code Edits: Profiling-Guided Agents for Repository Performance Optimization". ICSE 2027: Accepted as a Full Paper.  <br/>
+
+240. Qi Zhan, Xing Hu, <strong>Xin Xia</strong>, Shanping Li.  "Differential Program Synthesis for Evolving High-Performance Kernels". ICSE 2027: Accepted as a Full Paper.  <br/>
+
+239. Tingwei Zhu, Junwei Zhang, Zhongxin Liu, Yangguang Feng, Xuanting Chen, <strong>Xin Xia</strong>. "Towards Understanding Issues in the Agent Skill Ecosystem: A Dual-Perspective Analysis". ICSE 2027: Accepted as a Full Paper.  <br/>
+
+238. Huan Li, Xing Hu, <strong>Xin Xia</strong>, Xinyu Wang.  "4SafeR: Flow-Sensitive Suite Synthesis for the Soundness of Unsafe Rust". ICSE 2027: Accepted as a Full Paper.  <br/>
+
+237. Fanjing Luo, Siqi Wang, Xing Hu, <strong>Xin Xia</strong>.  "Bottleneck-Constrained Code Generation: Hard Profiling Gates for LLM GPU Kernel Optimization". ICSE 2027: Accepted as a Full Paper.  <br/>
+
+236. Shuhan Liu, Yukai Zhao, Xing Hu, Kui Liu, Xiaohu Yang, <strong>Xin Xia</strong>.  "BOUND: Boundary-Oriented Model Editing for Package Hallucination". ICSE 2027: Accepted as a Full Paper.  <br/>
+
+235. Yue Zhang, Guang Yang, Xing Hu, <strong>Xin Xia</strong>. "LOREBench: A Repository-Level Code Generation Benchmark for Low-Resource Languages". ICSE 2027: Accepted as a Full Paper.  <br/>
 
 234. Qi Zhan, Xing Hu, <strong>Xin Xia</strong>, Shanping Li. "Lifting CUDA Tensor Kernels to Tile-Level Programs" CGO 2027: Accepted as a Full Paper.  <br/>
 
