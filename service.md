@@ -19,8 +19,14 @@ permalink: /service/
 ## 2028
 
 <ol>
-<li>General co-Chair  --  43rd IEEE/ACM International Conference on Automated Software Engineering (ASE 2028) </li>
-  
+<li>General co-Chair  -- ASE 2028 </li>
+  <li>Industry co-Chair  --  FSE 2028  </li>
+</ol>
+
+## 2027
+<ol>
+<li>Journal First co-Chair  --  FSE 2027 </li>
+     <li>Program Committee  -- FSE 2027, ICSE 2027, ISSTA 2027, ASE 2027  </li>
 </ol>
 
 ## 2026
